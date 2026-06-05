@@ -46,7 +46,7 @@ void AddBracket_80_4_B_Scripts();
 void AddBracket_Custom_Scripts();
 void AddSC_progression_module_commandscript();
 
-void Addmod_progression_systemScripts()
+void Addmod_01_progression_systemScripts()
 {
     AddProgressionSystemScripts();
     AddSC_progression_module_commandscript();
